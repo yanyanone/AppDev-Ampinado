@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Merian Ampinado</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 650px;
+            padding: 50px 30px;
+            text-align: center;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 25px;
+            backdrop-filter: blur(15px);
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+        }
+
+        h1 {
+            font-size: 38px;
+            margin-bottom: 15px;
+            background: linear-gradient(90deg, #a18cd1, #fbc2eb);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .subtitle {
+            font-size: 13px;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            color: #b8b5d6;
+            margin-bottom: 30px;
+        }
+
+        p {
+            font-size: 16px;
+            line-height: 1.9;
+            color: #dedcf5;
+            margin-bottom: 30px;
+        }
+
+        .center-image {
+            width: 210px;
+            height: 210px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid #a18cd1;
+            box-shadow: 0 0 25px rgba(161, 140, 209, 0.6);
+            transition: 0.4s ease;
+        }
+
+        .center-image:hover {
+            transform: scale(1.08);
+            box-shadow: 0 0 40px rgba(251, 194, 235, 0.8);
+        }
+
+        .tag {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 10px 22px;
+            border: 1px solid #a18cd1;
+            border-radius: 30px;
+            color: #e4d5ff;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        footer {
+            margin-top: 30px;
+            font-size: 12px;
+            color: #aaa5c9;
+        }
+
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 29px;
+            }
+
+            .container {
+                padding: 40px 20px;
+            }
+
+            .center-image {
+                width: 170px;
+                height: 170px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="subtitle">Welcome to my profile</div>
+
+        <h1>Merian R. Ampinado</h1>
+
+        <p>
+            Hi! I'm 20 years old and I live in Victorias City.
+            <br>
+            I'm a BSCS student at STI West Negros University!
+        </p>
+
+        <img src="111.webp"
+             alt="Merian's Profile Picture"
+             class="center-image">
+
+        <div class="tag">BSCS STUDENT | FUTURE DEVELOPER</div>
+
+        <footer>
+            © 2026 Merian R. Ampinado | Personal Website
+        </footer>
+
+    </div>
+
+</body>
+</html>
